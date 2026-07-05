@@ -1,0 +1,81 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = DCIM.Web
+build_property.RootNamespace = DCIM.Web
+build_property.ProjectDir = \\Mac\Home\Downloads\AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN\src\DCIM.Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = \\Mac\Home\Downloads\AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN\src\DCIM.Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Admin/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Admin/Views/Main/LoginRecordQuery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTWFpblxMb2dpblJlY29yZFF1ZXJ5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Admin/Views/Main/MenuRoleAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTWFpblxNZW51Um9sZUFkbWluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Admin/Views/Main/SysConfig.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcTWFpblxTeXNDb25maWcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/DCIM/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRENJTVxWaWV3c1xIb21lXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcV2ViXFZpZXdzXEhvbWVcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Web/Views/Main/LoginRecordQuery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcV2ViXFZpZXdzXE1haW5cTG9naW5SZWNvcmRRdWVyeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Web/Views/Main/MenuRoleAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcV2ViXFZpZXdzXE1haW5cTWVudVJvbGVBZG1pbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Areas/Web/Views/Main/SysConfig.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcV2ViXFZpZXdzXE1haW5cU3lzQ29uZmlnLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Views/Home/Menu.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxNZW51LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Views/Main/LoginRecordQuery.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpblxMb2dpblJlY29yZFF1ZXJ5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Views/Main/MenuRoleAdmin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpblxNZW51Um9sZUFkbWluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Views/Main/SysConfig.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFpblxTeXNDb25maWcuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Downloads/AMS_V15_P4_P8_SQLAUTH_MENU_NEEDLOGIN/src/DCIM.Web/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 

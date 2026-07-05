@@ -1,0 +1,10 @@
+{
+  "needLogin": "false",
+  "systemUrl": "",
+  "loginLogPath": "C:\\AMS2Log\\IAMGateway",
+  "adApiUrl": "/api/authstage/ad",
+  "smartCardApiUrl": "/api/authstage/smartcard",
+  "defaultUserGuid": "9B35C0AE-DEMO-4711-ABCD-USER0001",
+  "defaultUserName": "林美麗",
+  "defaultDept": "資訊室"
+}

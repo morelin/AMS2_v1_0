@@ -1,0 +1,25 @@
+@* AMS2 政府標案版：Razor View 已保留 MVC 架構與繁體中文註解。 *@
+@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8" />
+    <title>IAM + DCIM Enterprise V15 功能目錄</title>
+    <link href="@Url.Content("~/lib/bootstrap/css/bootstrap.min.css")" rel="stylesheet" />
+</head>
+<body>
+    <div class="container mt-4">
+        <h2>IAM + DCIM Enterprise V15 功能目錄</h2>
+        <div class="card p-3 mt-3">
+            <a class="btn btn-primary mt-2" href="/">MFA登入首頁</a>
+            <a class="btn btn-success mt-2" href="/DCIM">機房維運系統</a>
+            <a class="btn btn-lightblue mt-2" href="/Main/LoginRecordQuery">登入紀錄查詢</a>
+            <a class="btn btn-lightblue mt-2" href="/Main/MenuRoleAdmin">Menu / Role 權限設定</a>
+            <a class="btn btn-secondary mt-2" href="/Main/SysConfig">sysConfig.txt 設定維護</a>
+            <a class="btn btn-success mt-2" href="/swagger">Swagger API</a>
+        </div>
+    </div>
+</body>
+</html>

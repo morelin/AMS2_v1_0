@@ -1,0 +1,165 @@
+@* AMS2 政府標案版：Razor View 已保留 MVC 架構與繁體中文註解。 *@
+@{
+    Layout = null;
+    var needLogin = (ViewBag.NeedLogin as bool?) ?? true;
+    var defaultGuid = Convert.ToString(ViewBag.DefaultUserGuid);
+    var defaultName = Convert.ToString(ViewBag.DefaultUserName);
+    var defaultDept = Convert.ToString(ViewBag.DefaultDept);
+}
+
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8" />
+    <title>MFA登入網站關卡動畫及AD帳密登入、智慧卡密碼</title>
+    <link href="@Url.Content("~/lib/bootstrap/css/bootstrap.min.css")" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="bg-light border-bottom p-3" style="font-family:'DFKai-SB','標楷體';">
+        <strong>IAM / DCIM 企業整合入口</strong>
+        <a class="btn btn-sm btn-outline-primary ms-2" href="/DCIM">機房維運系統</a>
+        <a class="btn btn-sm btn-outline-dark ms-2" href="/swagger">SwaggerAPI</a>
+    </div>
+    <nav id="topNavbar" class="navbar bg-dark" style="display:@(needLogin ? "none" : "flex");">
+        <a class="navbar-brand" href="#">
+            資訊資產 ADM
+        </a>
+
+        <ul id="menuBar" class="navbar-nav">
+            @if (!needLogin)
+            {
+                <li class="nav-item"><a class="nav-link" href="/InfoAsset">InfoAsset</a></li>
+                <li class="nav-item"><a class="nav-link" href="/RackOperation">RackOperation</a></li>
+                <li class="nav-item"><a class="nav-link" href="/Workflow">Workflow</a></li>
+                <li class="nav-item"><a class="nav-link" href="/SystemAdmin">SystemAdmin</a></li>
+                <li class="nav-item"><a class="nav-link" href="/SwaggerAPI">SwaggerAPI</a></li>
+            }
+        </ul>
+
+        <span
+            id="loginUserBox"
+            class="text-warning"
+            style="margin-left:auto;">
+            @if (!needLogin)
+            {
+                <text>@defaultDept / @defaultName（免登入模式）</text>
+            }
+        </span>
+    </nav>
+
+    <div id="loginPanel" class="container mt-4" style="display:@(needLogin ? "block" : "none");">
+        <div>
+            <span id="step1" class="step">
+                <span class="no">1</span>
+                <br />
+                輸入帳號/密碼/卡片密碼
+            </span>
+
+            <span id="step2" class="step">
+                <span class="no">2</span>
+                <br />
+                AD驗證
+            </span>
+
+            <span id="step3" class="step">
+                <span class="no">3</span>
+                <br />
+                智慧卡驗證
+            </span>
+
+            <span id="step4" class="step">
+                <span class="no">4</span>
+                <br />
+                EntryID + SSO
+            </span>
+        </div>
+
+        <h2 class="mt-3">
+            MFA登入網站關卡動畫及AD帳密登入、智慧卡密碼
+        </h2>
+
+        <div class="card p-3 mt-3">
+            <label>帳號：</label>
+            <input
+                id="account"
+                class="form-control"
+                value="test123" />
+
+            <label class="mt-3">密碼：</label>
+
+            <div class="row">
+                <div class="col">
+                    <input
+                        id="password"
+                        class="form-control"
+                        type="password"
+                        value="P@ssw0rd!" />
+                </div>
+
+                <div class="col">
+                    <button class="btn btn-warning">
+                        🔑 忘記密碼
+                    </button>
+                </div>
+            </div>
+
+            <label class="mt-3">卡片密碼：</label>
+            <input
+                id="cardPassword"
+                class="form-control"
+                type="password"
+                value="123456" />
+
+            <button
+                id="loginButton"
+                class="btn btn-lightblue mt-3"
+                onclick="login()">
+                登入
+            </button>
+        </div>
+
+        <div id="adResult" class="mt-2">
+            AD登入驗證結果：尚未驗證
+        </div>
+
+        <div id="cardResult" class="mt-2">
+            智慧卡登入驗證結果：尚未驗證
+        </div>
+
+        <pre id="resultWindow" class="bg-dark text-white p-3 mt-3">尚未登入</pre>
+    </div>
+
+    <div id="orgModal" class="modal-mask">
+        <div class="modal-box">
+            <button
+                class="btn btn-danger"
+                onclick="closeOrgModal()">
+                關閉
+            </button>
+
+            <h2>全集團組織圖（D3.js動畫示意）</h2>
+
+            <div id="orgChartArea">
+            </div>
+        </div>
+    </div>
+
+    <script src="@Url.Content("~/lib/jquery/jquery.min.js")"></script>
+    <script src="@Url.Content("~/lib/bootstrap/js/bootstrap.bundle.min.js")"></script>
+    <script src="@Url.Content("~/lib/d3/d3.min.js")"></script>
+    <script>
+        // 後端 sysconfig.json 控制：needLogin=false 時略過 MFA，直接開啟 MenuBar。
+        window.AMS_SYS_CONFIG = {
+            needLogin: @needLogin.ToString().ToLowerInvariant(),
+            defaultUserGuid: "@defaultGuid",
+            defaultUserName: "@defaultName",
+            defaultDept: "@defaultDept"
+        };
+    </script>
+    <script src="@Url.Content("~/js/common.js")"></script>
+    <script src="@Url.Content("~/js/login-page.js")"></script>
+</body>
+
+</html>

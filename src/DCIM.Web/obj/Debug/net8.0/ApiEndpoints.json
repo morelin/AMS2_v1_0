@@ -1,0 +1,1113 @@
+[
+  {
+    "ContainingType": "AMS.Web.Areas.Admin.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "Admin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Admin.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "Admin/Index",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Admin.Controllers.MainController",
+    "Method": "LoginRecordQuery",
+    "RelativePath": "Admin/Main/LoginRecordQuery",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Admin.Controllers.MainController",
+    "Method": "MenuRoleAdmin",
+    "RelativePath": "Admin/Main/MenuRoleAdmin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Admin.Controllers.MainController",
+    "Method": "SysConfig",
+    "RelativePath": "Admin/Main/SysConfig",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/authstage",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/authstage",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/authstage-stage1-stage2-stage3",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/authstage-stage1-stage2-stage3",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/authstage-stage1-stage2-stage3/verify",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/authstage-stage1-stage2-stage3/verify",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/authstage-stage1-stage2-stage3/verify-stage2-stage3",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/authstage-stage1-stage2-stage3/verify-stage2-stage3",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/authstage/verify",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/authstage/verify",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/authstage/verify-stage2-stage3",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/authstage/verify-stage2-stage3",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.InventoryController",
+    "Method": "ExportExcel",
+    "RelativePath": "api/inventory/excel",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.LoginRecordController",
+    "Method": "Query",
+    "RelativePath": "api/logins/query",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "loginDate",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.LogsController",
+    "Method": "Recent",
+    "RelativePath": "api/logs/{category}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "category",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "take",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.MenuController",
+    "Method": "GetMenuByGuid",
+    "RelativePath": "api/menu/by-guid",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "guid",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.OrgController",
+    "Method": "GetAllDepJobTitle",
+    "RelativePath": "api/org/getAllDepJobTitle",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetRacks",
+    "RelativePath": "api/racks",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IReadOnlyList\u00601[[DCIM.Api.Models.RackDto, DCIM.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetRack",
+    "RelativePath": "api/racks/{rackNo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetManualStatuses",
+    "RelativePath": "api/racks/{rackNo}/manual-status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IReadOnlyList\u00601[[DCIM.Api.Models.RackManualStatusDto, DCIM.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "SaveManualStatus",
+    "RelativePath": "api/racks/{rackNo}/manual-status",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.RackManualStatusSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackManualStatusDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetMerge",
+    "RelativePath": "api/racks/{rackNo}/merge",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackMergeDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "SaveMerge",
+    "RelativePath": "api/racks/{rackNo}/merge",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.RackMergeSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackMergeDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "SaveRackOwner",
+    "RelativePath": "api/racks/{rackNo}/owner",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.RackOwnerSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackSysInfoDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetSysInfo",
+    "RelativePath": "api/racks/{rackNo}/sysinfo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackSysInfoDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "SaveSysInfo",
+    "RelativePath": "api/racks/{rackNo}/sysinfo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.RackSysInfoSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackSysInfoDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetDevice",
+    "RelativePath": "api/racks/{rackNo}/u/{u}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "u",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.DeviceDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "GetMapConfig",
+    "RelativePath": "api/racks/map-config",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.MapConfigDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "SavePositions",
+    "RelativePath": "api/racks/positions",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.RackPositionSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IReadOnlyList\u00601[[DCIM.Api.Models.RackPositionDto, DCIM.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "SaveLayout",
+    "RelativePath": "api/racks/save-layout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.RackLayoutSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.RackController",
+    "Method": "Search",
+    "RelativePath": "api/racks/search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "assetNo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.RackSearchResultDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.RoleController",
+    "Method": "GetMenuRoles",
+    "RelativePath": "api/roles/menu-roles",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.RoleController",
+    "Method": "DeleteMenuRole",
+    "RelativePath": "api/roles/menu-roles/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.RoleController",
+    "Method": "SaveMenuRole",
+    "RelativePath": "api/roles/menu-roles/save",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.MenuRoleRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.RoleController",
+    "Method": "GetUserRoleAssigns",
+    "RelativePath": "api/roles/user-role-assigns",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.RoleController",
+    "Method": "DeleteUserRoleAssign",
+    "RelativePath": "api/roles/user-role-assigns/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.RoleController",
+    "Method": "SaveUserRoleAssign",
+    "RelativePath": "api/roles/user-role-assigns/save",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.UserRoleAssignRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/Stage1-Stage2-Stage3",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/Stage1-Stage2-Stage3",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/Stage1-Stage2-Stage3/verify",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/Stage1-Stage2-Stage3/verify",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "Preflight",
+    "RelativePath": "api/Stage1-Stage2-Stage3/verify-stage2-stage3",
+    "HttpMethod": "OPTIONS",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "IAM.Api.Controllers.AuthStageController",
+    "Method": "VerifyStage2AndStage3",
+    "RelativePath": "api/Stage1-Stage2-Stage3/verify-stage2-stage3",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "IAM.Api.Models.AuthVerifyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Controllers.System.SysConfigController",
+    "Method": "Get",
+    "RelativePath": "api/sysconfig",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Controllers.System.SysConfigController",
+    "Method": "Save",
+    "RelativePath": "api/sysconfig",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "System.Collections.Generic.Dictionary\u00602[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.UiAdminController",
+    "Method": "GetLoginButton",
+    "RelativePath": "api/ui-admin/login-button",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.LoginButtonConfigDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.UiAdminController",
+    "Method": "SaveLoginButton",
+    "RelativePath": "api/ui-admin/login-button",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.LoginButtonConfigSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.LoginButtonConfigDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.UiAdminController",
+    "Method": "GetMenus",
+    "RelativePath": "api/ui-admin/menus",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IReadOnlyList\u00601[[DCIM.Api.Models.MenuApiUrlDto, DCIM.Web, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.UiAdminController",
+    "Method": "SaveMenu",
+    "RelativePath": "api/ui-admin/menus",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "DCIM.Api.Models.MenuApiUrlSaveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "DCIM.Api.Models.MenuApiUrlDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.UiAdminController",
+    "Method": "DeleteMenu",
+    "RelativePath": "api/ui-admin/menus/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "modifiedBy",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.WorkflowController",
+    "Method": "Applications",
+    "RelativePath": "api/workflow/applications",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "applicant",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "custodian",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "date",
+        "Type": "System.Nullable\u00601[[System.DateOnly, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.WorkflowController",
+    "Method": "Current",
+    "RelativePath": "api/workflow/current/{rackNo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rackNo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "DCIM.Api.Controllers.WorkflowController",
+    "Method": "Queue",
+    "RelativePath": "api/workflow/queue",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "date",
+        "Type": "System.Nullable\u00601[[System.DateOnly, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.DCIM.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "DCIM",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.DCIM.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "DCIM/Index",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Program\u002B\u003C\u003Ec",
+    "Method": "\u003C\u003CMain\u003E$\u003Eb__0_11",
+    "RelativePath": "health",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Web.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "web",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Web.Controllers.HomeController",
+    "Method": "Index",
+    "RelativePath": "web/Index",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Web.Controllers.MainController",
+    "Method": "LoginRecordQuery",
+    "RelativePath": "web/Main/LoginRecordQuery",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Web.Controllers.MainController",
+    "Method": "MenuRoleAdmin",
+    "RelativePath": "web/Main/MenuRoleAdmin",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "AMS.Web.Areas.Web.Controllers.MainController",
+    "Method": "SysConfig",
+    "RelativePath": "web/Main/SysConfig",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

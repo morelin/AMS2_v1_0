@@ -1,0 +1,127 @@
+@* AMS2 政府標案版：Razor View 已保留 MVC 架構與繁體中文註解。 *@
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Menu功能角色權限設定</title>
+    <link href="/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container mt-4">
+        <h2>Menu功能角色權限設定</h2>
+
+        <div class="card p-3">
+            <h3>指派［Menu功能項目］=>［功能角色］</h3>
+            <div class="alert alert-info">Menu 功能項英文名稱請對應根目錄，例如 InfoAsset → /InfoAsset、RackOperation → /RackOperation、Workflow → /Workflow。</div>
+
+            <input id="menuRoleId" type="hidden" />
+
+            <div class="row">
+                <div class="col">
+                    <input id="roleCode" class="form-control" placeholder="角色代碼" />
+                </div>
+
+                <div class="col">
+                    <input id="roleName" class="form-control" placeholder="角色名稱" />
+                </div>
+
+                <div class="col">
+                    <input id="menuText" class="form-control" placeholder="英文名稱（中文說明），例：RackOperation（機房維運系統）" />
+                </div>
+
+                <div class="col">
+                    <input id="menuUrl" class="form-control" placeholder="根目錄URL，例：/RackOperation" />
+                </div>
+
+                <div class="col">
+                    <input id="apiUrl" class="form-control" placeholder="API URL" />
+                </div>
+            </div>
+
+            <label class="mt-2">
+                <input id="menuRoleEnabled" type="checkbox" checked />
+                啟用
+            </label>
+
+            <button class="btn btn-success mt-2" onclick="saveMenuRole()">
+                儲存
+            </button>
+
+            <table class="table mt-3">
+                <thead class="table-success">
+                    <tr>
+                        <th>ID</th>
+                        <th>角色代碼</th>
+                        <th>角色名稱</th>
+                        <th>Menu</th>
+                        <th>URL</th>
+                        <th>API</th>
+                        <th>啟停</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+
+                <tbody id="menuRoleRows">
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card p-3 mt-3">
+            <h3>指派［功能角色］=>［人員］</h3>
+
+            <input id="userRoleId" type="hidden" />
+
+            <div class="row">
+                <div class="col">
+                    <input id="userGuid" class="form-control" placeholder="使用者GUID" />
+                </div>
+
+                <div class="col">
+                    <input id="userName" class="form-control" placeholder="人員姓名" />
+                </div>
+
+                <div class="col">
+                    <input id="assignRoleCode" class="form-control" placeholder="角色代碼" />
+                </div>
+            </div>
+
+            <label class="mt-2">
+                <input id="userRoleEnabled" type="checkbox" checked />
+                啟用
+            </label>
+
+            <button class="btn btn-success mt-2" onclick="saveUserRoleAssign()">
+                儲存
+            </button>
+
+            <table class="table mt-3">
+                <thead class="table-success">
+                    <tr>
+                        <th>ID</th>
+                        <th>GUID</th>
+                        <th>姓名</th>
+                        <th>角色</th>
+                        <th>啟停</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+
+                <tbody id="userRoleRows">
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="/lib/jquery/jquery.min.js"></script>
+    <script src="/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/common.js"></script>
+    <script src="/js/menu-role-admin.js"></script>
+</body>
+
+</html>

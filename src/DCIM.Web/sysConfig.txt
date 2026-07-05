@@ -1,0 +1,6 @@
+# AMS V15 系統設定檔
+# 格式：Key=Value；封閉內網可直接修改本檔或由後台設定頁維護。
+SystemUrl=
+LoginLogPath=C:\AMS2Log\IAMGateway
+AdApiUrl=/api/authstage/ad
+SmartCardApiUrl=/api/authstage/smartcard

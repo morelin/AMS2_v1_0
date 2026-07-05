@@ -1,0 +1,138 @@
+@* AMS2 政府標案版：Razor View 已保留 MVC 架構與繁體中文註解。 *@
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var apiBase = ViewBag.ApiBaseUrl as string ?? "";
+}
+<section class="hero">
+    <h1>機房櫃位 2D 配置圖 / 42U 立體機櫃維運 UI</h1>
+    <p>後端 API：同一站台 /api/*　前端首頁：/DCIM　資料來源：前端所有清單/櫃位/排單內容皆由 DCIM.Api 串接 SQL 回傳</p>
+    <p class="legend-line">
+        <span class="tag Green">綠色：正常</span>
+        <span class="tag Yellow">黃色：更新在途中</span>
+        <span class="tag Red">紅色：待更新</span>
+        <span class="tag Gray">灰色：尚可申請之櫃位</span>
+        <span class="tag LightBlue">淺藍色：已預約上架</span>
+    </p>
+</section>
+
+<section class="panel full navtab-wrapper">
+    <ul class="nav nav-tabs" role="tablist">
+        <li class="nav-item"><button class="nav-link active" data-tab="rackTab" onclick="switchTab('rackTab')">機房機櫃配置平面圖</button></li>
+        <li class="nav-item"><button class="nav-link" data-tab="transitTab" onclick="switchTab('transitTab')">更新在途中</button></li>
+        <li class="nav-item"><button class="nav-link" data-tab="workflowTab" onclick="switchTab('workflowTab'); loadWorkflowQueue()">本日進出機房申請排單</button></li>
+        <li class="nav-item"><button class="nav-link" data-tab="applySearchTab" onclick="switchTab('applySearchTab'); loadApplySearch()">申請單查詢</button></li>
+        <li class="nav-item"><button class="nav-link" data-tab="sysLogTab" onclick="switchTab('sysLogTab'); loadLogs('SysLog')">SysLog Dashboard</button></li>
+        <li class="nav-item"><button class="nav-link" data-tab="userLogTab" onclick="switchTab('userLogTab'); loadLogs('UserLog')">UserLog Dashboard</button></li>
+        <li class="nav-item"><button class="nav-link" data-tab="adminTab" onclick="switchTab('adminTab'); loadUiAdmin()">設定網頁</button></li>
+    </ul>
+
+    <div class="tab-content-box">
+        <div id="rackTab" class="tab-pane active">
+            <section class="panel inner-panel map-panel">
+                <div class="layer-titlebar"><h2>第一層：機房櫃位2D配置圖</h2><button class="green" onclick="downloadInventoryExcel()">生成Excel盤點表</button></div>
+                <div id="rackMap" class="rack-map"></div>
+            </section>
+            <section class="panel inner-panel rack-detail-box mt-12">
+                <div class="rack-detail-grid">
+                    <div>
+                        <h2>第二層：立體第？機櫃：有 42U 櫃位</h2>
+                        <div class="system-intro-line">系統介紹：請先選取櫃位<span class="system-intro-edit" onclick="editSystemIntro()">［編輯］</span></div>
+                        <div id="rackTitle">請先點選上方櫃位</div>
+                        <div id="rack42u" class="rack42u"></div>
+                    </div>
+                    <div class="detail">
+                        <h2>設備健康狀態 / 零件 BOM</h2>
+                        <div id="deviceDetail">請點選任一 U 位置。</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div id="transitTab" class="tab-pane">
+            <section class="panel inner-panel">
+                <h2>更新在途中</h2>
+                <p>請先至「機房機櫃配置平面圖」頁籤點選黃色設備，或直接開啟測試申請表。</p>
+                <button class="yellow" onclick="showApplyAttachment()">開啟在途中-進出機房申請表</button>
+                <div id="transitPanel" class="mt-12">尚未選取黃色設備。</div>
+            </section>
+        </div>
+
+        <div id="workflowTab" class="tab-pane">
+            <section class="panel inner-panel" id="machineRoomRecordBox">
+                <h2>本日進出機房申請排單</h2>
+                <div class="workflow-datebar">查詢日期：<input id="workflowDate" type="date" onchange="loadWorkflowQueue()" /> <button class="blue small" onclick="loadWorkflowQueue()">查詢</button></div>
+                <div id="workflowPanel">尚未載入。</div>
+            </section>
+        </div>
+
+        <div id="applySearchTab" class="tab-pane">
+            <section class="panel inner-panel">
+                <h2>申請單查詢</h2>
+                <div class="workflow-datebar">
+                    申請者：<input id="applySearchApplicant" class="rack-search-input" placeholder="輸入申請者姓名或單位" />
+                    保管者：<input id="applySearchCustodian" class="rack-search-input" placeholder="輸入保管人姓名" />
+                    日期：<input id="applySearchDate" type="date" />
+                    <button class="blue small" onclick="loadApplySearch()">查詢</button>
+                    <button class="yellow small" onclick="clearApplySearch()">清空</button>
+                </div>
+                <div id="applySearchPanel">尚未查詢。</div>
+            </section>
+        </div>
+
+        <div id="sysLogTab" class="tab-pane">
+            <section class="panel inner-panel" id="logDashboardBox">
+                <h2>SysLog Dashboard（每筆 Log 含下一行執行IP）</h2>
+                <div id="logPanel">尚未載入。</div>
+            </section>
+        </div>
+
+        <div id="userLogTab" class="tab-pane">
+            <section class="panel inner-panel">
+                <h2>UserLog Dashboard（每筆 Log 含下一行執行IP）</h2>
+                <div id="userLogPanel">尚未載入。</div>
+            </section>
+        </div>
+
+        <div id="adminTab" class="tab-pane">
+            <section class="panel inner-panel">
+                <h2>設定網頁：登入按鈕 / Menu-API-URL</h2>
+                <div class="admin-grid">
+                    <div class="admin-card">
+                        <h3>登入按鈕管理</h3>
+                        <label>登入文字<input id="loginButtonText" value="登入"></label>
+                        <label>登入底色<input id="loginButtonColor" type="color" value="#7dd3fc"></label>
+                        <label>成功文字<input id="loginSuccessText" value="登入通過"></label>
+                        <label>成功底色<input id="loginSuccessColor" type="color" value="#22c55e"></label>
+                        <label>修改人 / 管理者<input id="loginModifiedBy" value="管理者"></label>
+                        <button id="managedLoginButton" class="managed-login" onclick="simulateLoginSuccess()">登入</button>
+                        <button class="blue" onclick="saveLoginButtonConfig()">儲存登入按鈕設定</button>
+                    </div>
+                    <div class="admin-card">
+                        <h3>Menu-API-URL 設定</h3>
+                        <input id="menuId" type="hidden" value="0">
+                        <label>Menu文字<input id="menuText" placeholder="例如：機房機櫃配置平面圖"></label>
+                        <label>後台 API-URL<input id="menuApiUrl" placeholder="例如：/api/racks"></label>
+                        <label>排序<input id="menuSortNo" type="number" value="1"></label>
+                        <label>修改人<input id="menuModifiedBy" value="管理者"></label>
+                        <label class="inline-check"><input id="menuIsEnabled" type="checkbox" checked>啟用</label>
+                        <button class="green" onclick="saveMenuApiUrl()">新增/修改</button>
+                        <button class="yellow" onclick="clearMenuForm()">清空</button>
+                        <div id="menuApiUrlTable" class="mt-12">尚未載入。</div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+</section>
+
+<div id="modal" class="modal hidden">
+    <div class="modal-box">
+        <button class="close" onclick="closeModal()">×</button>
+        <div id="modalContent"></div>
+    </div>
+</div>
+
+<script>
+window.DCIM_API_BASE = '@apiBase';
+</script>
+<script src="~/js/site.js"></script>

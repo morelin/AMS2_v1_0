@@ -1,0 +1,36 @@
+@* AMS2 政府標案版：Razor View 已保留 MVC 架構與繁體中文註解。 *@
+@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8" />
+    <title>sysConfig.txt 系統設定維護</title>
+    <link href="@Url.Content("~/lib/bootstrap/css/bootstrap.min.css")" rel="stylesheet" />
+</head>
+<body>
+    <div class="container mt-4">
+        <h2>sysConfig.txt 系統設定維護</h2>
+        <div class="alert alert-info">
+            可在此維護登入 Log 路徑、AD-API 網址、智慧卡-API 網址與系統網址。儲存後會寫入專案根目錄 sysConfig.txt。
+        </div>
+        <div class="card p-3">
+            <label class="fw-bold">系統網址 SystemUrl</label>
+            <input id="SystemUrl" class="form-control" />
+            <label class="fw-bold mt-3">登入 Log 路徑 LoginLogPath</label>
+            <input id="LoginLogPath" class="form-control" />
+            <label class="fw-bold mt-3">AD-API 網址 AdApiUrl</label>
+            <input id="AdApiUrl" class="form-control" />
+            <label class="fw-bold mt-3">智慧卡-API 網址 SmartCardApiUrl</label>
+            <input id="SmartCardApiUrl" class="form-control" />
+            <button class="btn btn-primary mt-3" onclick="saveSysConfig()">儲存設定檔</button>
+        </div>
+        <pre id="sysConfigResult" class="bg-dark text-white p-3 mt-3"></pre>
+    </div>
+    <script src="@Url.Content("~/lib/jquery/jquery.min.js")"></script>
+    <script src="@Url.Content("~/lib/bootstrap/js/bootstrap.bundle.min.js")"></script>
+    <script src="@Url.Content("~/js/common.js")"></script>
+    <script src="@Url.Content("~/js/sys-config.js")"></script>
+</body>
+</html>

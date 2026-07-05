@@ -1,0 +1,17 @@
+@* AMS2 政府標案版：Razor View 已保留 MVC 架構與繁體中文註解。 *@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DCIM 機房櫃位狀態查詢系統</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <nav class="navbar">
+        <div class="brand">DCIM Workflow + Log Dashboard</div>
+        <div class="user">@ViewBag.Unit / @ViewBag.UserName</div>
+    </nav>
+    <main>@RenderBody()</main>
+</body>
+</html>

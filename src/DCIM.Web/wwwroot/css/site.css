@@ -1,0 +1,133 @@
+/* AMS2 政府標案版：樣式表採繁體中文註解，維持 Bootstrap 本機化與離線部署。 */
+body{margin:0;font-family:"Microsoft JhengHei",Arial,sans-serif;background:#eef4f8;color:#17202a;font-size:16px}.navbar{height:58px;background:#0b2d4d;color:#ffd966;display:flex;align-items:center;justify-content:space-between;padding:0 24px;box-shadow:0 2px 10px #0003}.brand{font-size:20px;font-weight:700}.user{font-size:16px}.hero,.panel,.toolbar{width:94%;margin:16px auto}.hero{background:#fff;border-left:8px solid #2f855a;padding:16px;border-radius:12px}.toolbar{display:flex;gap:12px;flex-wrap:wrap}.toolbar button,.close{border:0;border-radius:10px;padding:11px 18px;font-weight:700;cursor:pointer}.blue{background:#0b2d4d;color:#ffd966}.yellow{background:#ffd966;color:#111}.red{background:#cf2e2e;color:#fff}.green{background:#27864b;color:#fff}.grid-layout{width:94%;margin:auto;display:grid;grid-template-columns:1.25fr .75fr 1fr;gap:16px}.panel{background:#fff;border-radius:14px;padding:16px;box-shadow:0 4px 16px #0001}.full{width:94%;margin:16px auto}.rack-map{display:grid;grid-template-columns:repeat(10,1fr);gap:8px;background:#dbe7ef;border:2px solid #aab8c2;padding:12px;border-radius:12px}.rack-cell{height:58px;border-radius:8px;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:inset 0 0 0 2px #ffffff88}.rack-cell.Green{background:#2e9b57}.rack-cell.Yellow{background:#d9a300;color:#111;animation:pulse 1.4s infinite}.rack-cell.Red{background:#d23b3b;animation:pulse 1s infinite}.rack42u{height:680px;overflow:auto;border:8px solid #2e3440;border-radius:12px;background:#1f2933;padding:8px}.u-row{height:30px;margin:2px 0;border-radius:6px;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 8px;cursor:pointer;font-size:14px}.u-row.Green{background:#287a45}.u-row.Yellow{background:#b8860b;color:#111}.u-row.Red{background:#b42323}.health{font-size:38px;font-weight:800}.bom-table,.log-table,.wf-table{width:100%;border-collapse:collapse}.bom-table th,.bom-table td,.log-table th,.log-table td,.wf-table th,.wf-table td{border:1px solid #cbd5df;padding:8px;text-align:left}.bom-table th,.log-table th,.wf-table th{background:#0b2d4d;color:#ffd966}.tag{display:inline-block;border-radius:999px;padding:4px 10px;font-weight:700}.tag.Green{background:#dff5e8;color:#166534}.tag.Yellow{background:#fff3cd;color:#7a5a00}.tag.Red{background:#ffe1e1;color:#991b1b}.modal{position:fixed;inset:0;background:#0008;display:flex;align-items:center;justify-content:center}.hidden{display:none}.modal-box{background:#fff;border-radius:16px;min-width:420px;max-width:780px;padding:22px;position:relative}.close{position:absolute;right:12px;top:12px;background:#ddd}@keyframes pulse{0%{filter:brightness(1)}50%{filter:brightness(1.35)}100%{filter:brightness(1)}}@media(max-width:1100px){.grid-layout{grid-template-columns:1fr}.rack42u{height:520px}}
+.apply-table{width:100%;border-collapse:collapse;margin-top:10px}.apply-table th,.apply-table td{border:1px solid #d7e3ee;padding:8px;text-align:left}.apply-table th{width:180px;background:#eef6ff}.device-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.rack-cell.Green,.u-row.Green{box-shadow:0 0 8px rgba(0,128,0,.35)}.rack-cell.Yellow,.u-row.Yellow{box-shadow:0 0 8px rgba(255,193,7,.55)}.rack-cell.Red,.u-row.Red{box-shadow:0 0 8px rgba(220,53,69,.55)}
+/* 2026-05-06 UI Fix: 機房進出記錄框、審查狀態、備註修改 */
+#machineRoomRecordBox{border-left:8px solid #1d4ed8}
+#logDashboardBox{border-left:8px solid #64748b}
+.transit-table{width:100%;border-collapse:collapse;margin:10px 0 16px}.transit-table th,.transit-table td{border:1px solid #cbd5df;padding:8px;text-align:left}.transit-table th{background:#fff3cd;color:#5f4600}.action-col{width:110px}.small{padding:6px 10px;border-radius:8px;font-size:14px}.review{display:inline-block;border-radius:999px;padding:4px 10px;font-weight:800;white-space:nowrap}.review.Approved{background:#dcfce7;color:#166534;border:1px solid #16a34a}.review.Pending{background:#dbeafe;color:#1e40af;border:1px solid #2563eb}.review.Rejected{background:#fee2e2;color:#991b1b;border:1px solid #dc2626}.remark-editor{width:100%;height:120px;border:1px solid #b6c2cf;border-radius:10px;padding:10px;font-size:16px;font-family:"Microsoft JhengHei",Arial,sans-serif}.wf-table td:nth-child(6){max-width:260px}.modal-box{max-height:86vh;overflow:auto}button{border:0;border-radius:10px;padding:9px 14px;font-weight:700;cursor:pointer}button:hover{filter:brightness(1.08)}
+/* 2026-05-15 V1062 NavTab + Gray Rack + Part Life Warning */
+.legend-line{display:flex;gap:8px;flex-wrap:wrap}.tag.Gray{background:#e5e7eb;color:#374151;border:1px solid #9ca3af}.rack-cell.Gray{background:#9ca3af;color:#111;box-shadow:inset 0 0 0 2px #ffffff88}.u-row.Gray{background:#6b7280;color:#fff}.navtab-wrapper{border-left:8px solid #0b2d4d}.nav{display:flex;gap:0;list-style:none;margin:0;padding:0;border-bottom:1px solid #b7c3d0;flex-wrap:wrap}.nav-item{margin:0}.nav-link{background:#eaf2f9;color:#0b2d4d;border:1px solid #b7c3d0;border-bottom:0;border-radius:10px 10px 0 0;padding:11px 16px;margin-right:4px;font-weight:800;cursor:pointer}.nav-link.active{background:#0b2d4d;color:#ffd966}.tab-content-box{width:550px;height:650px;resize:both;overflow:auto;min-width:550px;min-height:650px;max-width:calc(100vw - 80px);max-height:78vh;border:1px solid #b7c3d0;border-top:0;border-radius:0 0 12px 12px;background:#f8fafc;padding:14px}.tab-pane{display:none}.tab-pane.active{display:block}.tab-grid-layout{width:max-content;min-width:1080px;margin:0;grid-template-columns:380px 300px 360px}.inner-panel{width:auto;margin:0}.mt-12{margin-top:12px}.part-life-box{background:#fff8dc;border:2px solid #facc15;border-radius:12px;padding:10px;margin:10px 0}.part-life-box.ok{background:#ecfdf5;border-color:#22c55e}.part-life-text{font-weight:800}.life-warning{color:#a16207;font-weight:900}.update-apply-table{width:100%;border-collapse:collapse}.update-apply-table th,.update-apply-table td{border:1px solid #cbd5df;padding:8px;text-align:left}.update-apply-table th{background:#0b2d4d;color:#ffd966}@media(max-width:760px){.tab-content-box{width:calc(100vw - 54px);min-width:320px}.tab-grid-layout{min-width:980px}}
+
+
+/* 2026-05-16 V1062 WebGIS/Three.js 底圖描點 + 45U + 分區用途 */
+.rack-map{display:block;position:relative;background:#dbe7ef;border:2px solid #aab8c2;padding:10px;border-radius:12px;min-width:520px}
+.map-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;flex-wrap:wrap}.upload-label{position:relative;overflow:hidden;display:inline-block}.upload-label input{position:absolute;left:-9999px}.zone-summary{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 10px}.zone-chip{display:inline-block;border:1px solid #94a3b8;background:#f8fafc;color:#0f172a;border-radius:999px;padding:4px 8px;font-size:13px;font-weight:800}.room-base-map{position:relative;width:100%;height:430px;background-image:url('/images/room-layout-base.jpg');background-size:cover;background-position:center center;border:1px solid #94a3b8;border-radius:12px;overflow:hidden;box-shadow:inset 0 0 0 9999px rgba(255,255,255,.16)}.room-base-map:before{content:"WebGIS / Three.js 互動圖層";position:absolute;left:10px;top:10px;background:rgba(11,45,77,.86);color:#ffd966;padding:5px 10px;border-radius:999px;font-weight:900;font-size:13px;z-index:2}.map-compass{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid #0b2d4d;color:#0b2d4d;font-weight:900;display:flex;align-items:center;justify-content:center;z-index:2}.gis-rack{position:absolute;transform:translate(-50%,-50%);width:58px;height:34px;border-radius:6px;border:2px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.05;font-size:13px;z-index:3;box-shadow:0 2px 8px #0006;transition:transform .15s ease, filter .15s ease}.gis-rack:hover{transform:translate(-50%,-50%) scale(1.15);z-index:10}.gis-rack small{font-size:11px}.gis-rack.Green{background:#2e9b57;color:#fff;animation:none}.gis-rack.Gray{background:#9ca3af;color:#111;animation:none}.gis-rack.Yellow{background:#ffd43b;color:#111;animation:gisBlinkYellow .9s infinite}.gis-rack.Red{background:#dc2626;color:#fff;animation:gisBlinkRed .75s infinite}@keyframes gisBlinkYellow{0%,100%{box-shadow:0 0 4px #0006,0 0 0 rgba(255,212,59,0)}50%{filter:brightness(1.25);box-shadow:0 0 14px #ffd43b,0 0 24px rgba(255,212,59,.95)}}@keyframes gisBlinkRed{0%,100%{box-shadow:0 0 4px #0006,0 0 0 rgba(220,38,38,0)}50%{filter:brightness(1.35);box-shadow:0 0 18px #dc2626,0 0 30px rgba(220,38,38,.95)}}.part-life-text{font-size:17px}.life-warning{color:#a16207;font-weight:900;background:#fff7ed;border-left:6px solid #f59e0b;padding:6px;margin-top:6px}.rack42u{height:720px}.tab-grid-layout{grid-template-columns:460px 300px 360px}
+
+/* 2026-05-18 Layout/DragPosition/NetworkType Fix */
+.tab-content-box{width:calc(100% - 28px);height:650px;min-width:550px;overflow:auto;resize:both}
+.map-panel{width:100%;box-sizing:border-box}.rack-detail-box{clear:both;border-left:8px solid #0f766e}.rack-detail-grid{display:grid;grid-template-columns:360px minmax(420px,1fr);gap:16px;align-items:start}.rack-detail-grid .detail{min-width:0}.rack-map{min-width:920px}.room-base-map{height:520px;touch-action:none}.toolbar-actions{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.position-help{background:#ecfeff;border-left:6px solid #0891b2;color:#164e63;padding:8px 10px;border-radius:8px;margin:6px 0 10px;font-weight:800}.gis-rack{cursor:grab;user-select:none;touch-action:none}.gis-rack:active{cursor:grabbing}.network-badge{display:inline-block;border-radius:999px;padding:5px 12px;font-weight:900;border:1px solid #111}.network-badge.Military{background:#22c55e;color:#052e16}.network-badge.Civil{background:#facc15;color:#422006}.network-badge.Special{background:#ef4444;color:#fff}.tag.Red{background:#fee2e2;color:#7f1d1d}.rack-cell.Red,.u-row.Red{background:#b91c1c}@media(max-width:1100px){.rack-detail-grid{grid-template-columns:1fr}.rack-map{min-width:760px}}
+
+
+/* 2026-05-20 Font/SystemIntro Fix */
+html, body, button, input, select, textarea, table, .panel, .tab-content-box {
+    font-family: "DFKai-SB", "標楷體", "KaiTi", "Microsoft JhengHei", serif !important;
+    font-size: 14px !important;
+}
+h1, h2, h3, h4, h5, h6, .brand, .nav-link, .panel-title, .section-title {
+    font-family: "DFKai-SB", "標楷體", "KaiTi", serif !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+}
+.system-intro-line {
+    margin: 6px 0 10px;
+    padding: 8px 10px;
+    border-left: 6px solid #0b2d4d;
+    background: #fff8dc;
+    color: #17202a;
+    border-radius: 8px;
+    font-family: "DFKai-SB", "標楷體", "KaiTi", serif !important;
+    font-size: 16px !important;
+    font-weight: 900 !important;
+}
+.system-intro-edit {
+    margin-left: 8px;
+    color: #0b2d4d;
+    text-decoration: underline;
+    cursor: pointer;
+    font-weight: 900;
+}
+
+
+/* TOPSAFE: modal 永遠在 WebGIS 閃爍櫃位之上 */
+.modal{z-index:2147483000 !important;}
+.modal-box{z-index:2147483001 !important;}
+.gis-rack{z-index:3;}
+.gis-rack:hover{z-index:10;}
+
+/* 2026-06-01 V2 Port固定 Port + Search/Fullscreen/3U/Reserved LightBlue */
+.rack-search-input{border:2px solid #0b2d4d;border-radius:10px;padding:10px 12px;min-width:240px;font-weight:900;background:#fff;color:#0b2d4d}
+.gis-rack.LightBlue{background:#7dd3fc;color:#082f49;animation:none;border-color:#e0f2fe}
+.tag.LightBlue{background:#e0f2fe;color:#075985;border:1px solid #38bdf8}
+.lightblue{background:#7dd3fc;color:#082f49;border:0;border-radius:10px;padding:9px 14px;font-weight:900;cursor:pointer}
+.rack-floating-focus{z-index:99 !important;transform:translate(-50%,-50%) scale(1.45) !important;outline:5px solid #38bdf8;box-shadow:0 0 0 8px rgba(125,211,252,.35),0 14px 30px #0008 !important;animation:rackFloatPulse .85s infinite alternate !important}
+@keyframes rackFloatPulse{from{filter:brightness(1)}to{filter:brightness(1.28)}}
+.u-row.u-upper-3u span{color:transparent;text-shadow:none}.u-row.u-upper-3u{opacity:.72}.u-row.u-bottom-3u{border-bottom:3px solid #0b2d4d;font-weight:900}.u-row.LightBlue{background:#bae6fd;color:#082f49}
+#roomBaseMap:fullscreen{width:100vw;height:100vh;background-size:contain;background-repeat:no-repeat;background-color:#e5eef6}.toolbar-actions button{white-space:nowrap}
+
+/* 2026-06-01 V4 Workflow Date + simplified review badges */
+.workflow-datebar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;background:#eef6ff;border-left:6px solid #2563eb;border-radius:8px;padding:8px 10px;margin:8px 0 12px;font-weight:900}
+.workflow-datebar input[type=date]{border:2px solid #0b2d4d;border-radius:8px;padding:7px 10px;font-weight:900;background:#fff;color:#0b2d4d}
+.review.Pending{background:#dbeafe !important;color:#1e3a8a !important;border:1px solid #60a5fa !important}
+.review.Rejected{background:#fee2e2 !important;color:#991b1b !important;border:1px solid #fca5a5 !important}
+.review.Approved{background:#16a34a !important;color:#fff !important;border:1px solid #15803d !important}
+
+/* 2026-06-03 Search + Fullscreen detail + sysInfo formatting + U focus */
+#rackTab:fullscreen{background:#f8fafc;width:100vw;height:100vh;overflow:auto;padding:14px;box-sizing:border-box}
+#rackTab:fullscreen .rack-detail-box{display:block;margin-top:12px;background:#fff;position:relative;z-index:5}
+#rackTab:fullscreen .room-base-map{height:52vh}
+.sysinfo-rendered{display:inline-block;margin-left:4px;line-height:1.7;vertical-align:top}.muted{color:#64748b}.u-floating-focus{outline:4px solid #0ea5e9 !important;box-shadow:0 0 0 6px rgba(14,165,233,.25),0 0 18px rgba(14,165,233,.75) !important;transform:scale(1.02)}
+.rack-search-input{min-width:220px}.map-toolbar b{font-size:16px!important}.rack-detail-box{margin-top:14px!important}.rack-detail-grid{position:relative;z-index:1}
+
+/* 2026-06-12 V6 Excel / Button Admin / Menu API URL Admin */
+.layer-titlebar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:8px}.layer-titlebar h2{margin:0}.admin-grid{display:grid;grid-template-columns:minmax(300px,420px) minmax(520px,1fr);gap:16px;align-items:start}.admin-card{background:#fff;border:1px solid #b7c3d0;border-left:8px solid #0b2d4d;border-radius:12px;padding:14px;box-shadow:0 3px 10px #00000010}.admin-card label{display:block;font-weight:900;margin:8px 0}.admin-card input[type=text],.admin-card input:not([type]),.admin-card input[type=number],.admin-card input[type=color]{display:block;width:100%;box-sizing:border-box;border:2px solid #0b2d4d;border-radius:8px;padding:8px 10px;margin-top:4px;background:#fff}.admin-card input[type=color]{height:42px;padding:3px}.inline-check{display:flex!important;align-items:center;gap:8px}.inline-check input{width:auto!important}.managed-login{display:block;margin:12px 0;background:#7dd3fc;color:#082f49;min-width:160px;border-radius:12px;border:2px solid #0b2d4d}.small{padding:5px 9px!important;border-radius:7px!important;margin:2px}@media(max-width:1100px){.admin-grid{grid-template-columns:1fr}}
+
+
+/* DCIM_V6 final: 跑馬燈機櫃資訊 + GIS 比例尺 */
+.rack-marquee{display:block;width:48px;overflow:hidden;white-space:nowrap;line-height:1.1}
+.rack-marquee>span{display:inline-block;min-width:100%;animation:dcimMarquee 9s linear infinite}
+.sysinfo-marquee{display:inline-block;vertical-align:middle;max-width:calc(100% - 70px);overflow:hidden;white-space:nowrap}
+.sysinfo-marquee>span{display:inline-block;min-width:100%;animation:dcimMarquee 15s linear infinite}
+@keyframes dcimMarquee{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+.map-scale-label{display:flex;align-items:center;gap:6px;border:2px solid #0b2d4d;border-radius:10px;padding:5px 8px;background:#fff;color:#0b2d4d;font-weight:900}
+.map-scale-label input{width:120px}.map-scale-label span{min-width:42px;text-align:right}
+
+/* 2026-06-24 AMS_V15_P3：底圖縮放只改背景圖，不縮放機櫃定位點 */
+.room-base-map{
+    background-size:100% 100%;
+    background-repeat:no-repeat;
+    background-position:center center;
+}
+.room-base-map .gis-rack{
+    transform:translate(-50%,-50%);
+}
+.room-base-map .gis-rack:hover{
+    transform:translate(-50%,-50%) scale(1.15);
+}
+
+/* AMS_V15_P4：第一層區域虛線框、多行提示、第二層多列介紹、45U獨立與合併框 */
+.rack-zone-frame{position:absolute;border:3px dashed rgba(11,45,77,.82);border-radius:14px;pointer-events:none;z-index:1;background:rgba(255,255,255,.06)}
+.rack-zone-frame span{position:absolute;right:8px;top:-18px;background:#fff7ed;color:#9a3412;border:2px dashed #f59e0b;border-radius:8px;padding:2px 8px;font-weight:900;letter-spacing:1px}
+.rack-tooltip{position:absolute;z-index:2147480000;min-width:260px;max-width:420px;background:#fff;border:3px solid #0b2d4d;border-radius:12px;box-shadow:0 12px 30px #0007;padding:10px 12px;font-weight:900;line-height:1.65;color:#17202a;pointer-events:none;text-align:left}
+.rack-tooltip.hidden{display:none}.tip-row,.intro-row{display:block;border-bottom:1px solid #e5e7eb;padding:2px 0}.tip-title{color:#0b2d4d}.tip-blank,.intro-blank{height:16px;border-bottom:0}.status-line.Red{color:#b91c1c}.status-line.Yellow{color:#a16207}.system-intro-box{display:block;background:#fffdf3;border:2px solid #0b2d4d;border-left:8px solid #f59e0b;border-radius:12px;padding:10px 12px;line-height:1.75;white-space:normal}.system-intro-line{background:transparent!important;border-left:0!important;padding:0!important}.u-row{min-height:24px;border:1px solid rgba(15,23,42,.25);display:flex!important;justify-content:space-between;align-items:center;padding:2px 8px;margin:1px 0;border-radius:5px}.u-row.u-merged{border-left:6px solid #f59e0b!important;border-right:6px solid #f59e0b!important;background-image:linear-gradient(90deg,rgba(245,158,11,.16),rgba(245,158,11,.04))}.u-row.u-merge-master{border-top:5px solid #f59e0b!important;font-weight:900}.u-row.u-merged:last-of-type{border-bottom:5px solid #f59e0b!important}.merge-grid{display:grid;grid-template-columns:repeat(5,minmax(70px,1fr));gap:6px;max-height:420px;overflow:auto;border:1px solid #cbd5e1;border-radius:10px;padding:10px;background:#f8fafc}.merge-unit{font-weight:900;background:#fff;border:1px solid #94a3b8;border-radius:8px;padding:6px}.merge-unit input{margin-right:5px}
+
+/* AMS_V15_P4_DCIM_STANDALONE：A/B/C/D/E/F/G/H 區域虛線改為可拖拉多邊形 */
+.zone-polygon-layer{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:auto;touch-action:none}
+.zone-group{cursor:move}.rack-zone-poly{fill:rgba(255,255,255,.035);stroke:#0b2d4d;stroke-width:.65;stroke-dasharray:1.2 1.2;vector-effect:non-scaling-stroke;pointer-events:visiblePainted}.rack-zone-poly:hover{fill:rgba(251,191,36,.10);stroke:#f59e0b;stroke-width:.9}.zone-label{font-family:"DFKai-SB","標楷體",serif;font-size:3px;font-weight:900;fill:#9a3412;stroke:#fff;stroke-width:.25;paint-order:stroke;pointer-events:all;cursor:move}.zone-handle{fill:#f59e0b;stroke:#7c2d12;stroke-width:.25;vector-effect:non-scaling-stroke;cursor:crosshair;pointer-events:all}.zone-handle:hover{fill:#ef4444}.gis-rack{z-index:5}.rack-tooltip{z-index:2147480000}
+
+
+/* AMS P7：DCIM 顯示優化、MVC-Localhost-API、42U、手動狀態設定 */
+.room-base-map .gis-rack{width:39px!important;height:23px!important;font-size:10px!important;border-radius:5px!important;line-height:1!important;padding:0!important;}
+.room-base-map .gis-rack small{font-size:9px!important;}
+.room-base-map .gis-rack .rack-marquee{max-width:35px!important;}
+.gis-rack.Green,.rack-cell.Green{background:#86efac!important;color:#052e16!important;animation:none!important;}
+.gis-rack.Yellow,.rack-cell.Yellow{background:#fef08a!important;color:#422006!important;animation:none!important;filter:none!important;}
+.u-row.Green{background:#86efac!important;color:#052e16!important;}
+.u-row.Yellow{background:#fef08a!important;color:#422006!important;animation:none!important;filter:none!important;}
+.rack-detail-grid{grid-template-columns:360px minmax(420px,1fr)!important;direction:ltr!important;}
+.rack-detail-grid>div:first-child{grid-column:1!important;}
+.rack-detail-grid>.detail{grid-column:2!important;}
+.rack42u{height:680px!important;max-width:360px!important;margin-left:0!important;margin-right:auto!important;}
+.manual-status-table{width:100%;border-collapse:collapse;max-height:520px;display:block;overflow:auto;}
+.manual-status-table th,.manual-status-table td{border:1px solid #cbd5df;padding:6px 8px;text-align:left;white-space:nowrap;}
+.manual-status-table th{background:#0b2d4d;color:#ffd966;position:sticky;top:0;}
+.manual-status-table select{min-width:170px;padding:4px;}
